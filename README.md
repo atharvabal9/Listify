@@ -77,14 +77,4 @@ npm run dev
 - **Filter** items by status (all / active / done)
 - **Real-time progress** rings and bars per list
 
-## Models
 
-```python
-ShoppingList
-  name, color (#hex), created_at, updated_at
-  → items (FK)
-
-ShoppingItem
-  list, name, quantity, unit, note
-  completed (bool), priority (int)
-```
